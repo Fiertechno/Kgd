@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>تاقیکردنەوەی دەروونزانی وەرزشی (علم النفس الرياضي)</title>
+    <title>تاقیکردنەوەی گشتیی دەروونزانی وەرزشی (علم النفس الرياضي)</title>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -14,7 +14,6 @@
             --bg-gradient: linear-gradient(135deg, #f0f4f8 0%, #e2e8f0 100%);
             --card-bg: #ffffff;
             --text-main: #1e293b;
-            --text-muted: #64748b;
             --success: #10b981;
             --success-bg: #ecfdf5;
             --danger: #ef4444;
@@ -22,13 +21,7 @@
             --border-radius: 16px;
             --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
         }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
             font-family: 'Cairo', 'Vazirmatn', sans-serif;
             background: var(--bg-gradient);
@@ -37,13 +30,7 @@
             padding: 20px 15px 60px;
             line-height: 1.7;
         }
-
-        .container {
-            max-width: 850px;
-            margin: 0 auto;
-        }
-
-        /* Header Section */
+        .container { max-width: 850px; margin: 0 auto; }
         .header {
             background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
             color: white;
@@ -52,35 +39,9 @@
             box-shadow: var(--shadow);
             margin-bottom: 25px;
             text-align: center;
-            position: relative;
-            overflow: hidden;
         }
-
-        .header::after {
-            content: "";
-            position: absolute;
-            top: -50%;
-            right: -20%;
-            width: 300px;
-            height: 300px;
-            background: rgba(255, 255, 255, 0.08);
-            border-radius: 50%;
-            pointer-events: none;
-        }
-
-        .header h1 {
-            font-size: 1.8rem;
-            font-weight: 800;
-            margin-bottom: 8px;
-        }
-
-        .header p {
-            font-size: 1rem;
-            opacity: 0.9;
-            font-family: 'Vazirmatn', sans-serif;
-        }
-
-        /* Controls Bar */
+        .header h1 { font-size: 1.8rem; font-weight: 800; margin-bottom: 8px; }
+        .header p { font-size: 1rem; opacity: 0.92; font-family: 'Vazirmatn', sans-serif; }
         .controls-bar {
             background: var(--card-bg);
             padding: 15px 20px;
@@ -97,12 +58,7 @@
             z-index: 100;
             border: 1px solid #e2e8f0;
         }
-
-        .progress-wrapper {
-            flex: 1;
-            min-width: 200px;
-        }
-
+        .progress-wrapper { flex: 1; min-width: 200px; }
         .progress-text {
             display: flex;
             justify-content: space-between;
@@ -111,7 +67,6 @@
             margin-bottom: 6px;
             font-family: 'Vazirmatn', sans-serif;
         }
-
         .progress-bar-bg {
             width: 100%;
             height: 10px;
@@ -119,21 +74,13 @@
             border-radius: 999px;
             overflow: hidden;
         }
-
         .progress-bar-fill {
             height: 100%;
             background: linear-gradient(90deg, #3b82f6, #10b981);
             width: 0%;
             transition: width 0.3s ease;
         }
-
-        .filter-group {
-            display: flex;
-            gap: 8px;
-            align-items: center;
-            font-family: 'Vazirmatn', sans-serif;
-        }
-
+        .filter-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-family: 'Vazirmatn', sans-serif; }
         select {
             padding: 8px 14px;
             border-radius: 10px;
@@ -144,13 +91,7 @@
             background: #f8fafc;
             color: var(--text-main);
             cursor: pointer;
-            outline: none;
         }
-
-        select:focus {
-            border-color: var(--primary);
-        }
-
         .btn {
             padding: 9px 18px;
             border-radius: 10px;
@@ -164,37 +105,11 @@
             align-items: center;
             gap: 6px;
         }
-
-        .btn-outline {
-            background: #f1f5f9;
-            color: var(--text-main);
-            border: 1px solid #cbd5e1;
-        }
-
-        .btn-outline:hover {
-            background: #e2e8f0;
-        }
-
-        .btn-primary {
-            background: var(--primary);
-            color: white;
-            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
-        }
-
-        .btn-primary:hover {
-            background: var(--primary-dark);
-            transform: translateY(-1px);
-        }
-
-        .btn-lg {
-            padding: 15px 35px;
-            font-size: 1.15rem;
-            border-radius: 14px;
-            width: 100%;
-            justify-content: center;
-        }
-
-        /* Question Card */
+        .btn-outline { background: #f1f5f9; color: var(--text-main); border: 1px solid #cbd5e1; }
+        .btn-outline:hover { background: #e2e8f0; }
+        .btn-primary { background: var(--primary); color: white; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25); }
+        .btn-primary:hover { background: var(--primary-dark); }
+        .btn-lg { padding: 15px 35px; font-size: 1.15rem; border-radius: 14px; width: 100%; justify-content: center; }
         .question-card {
             background: var(--card-bg);
             border-radius: var(--border-radius);
@@ -202,61 +117,14 @@
             margin-bottom: 20px;
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
             border: 1.5px solid #e2e8f0;
-            transition: transform 0.2s, border-color 0.2s;
         }
-
-        .question-card:hover {
-            border-color: #cbd5e1;
-        }
-
-        .question-card.card-correct {
-            border-color: var(--success);
-            background: linear-gradient(to bottom, #ffffff, #f0fdf4);
-        }
-
-        .question-card.card-wrong {
-            border-color: var(--danger);
-            background: linear-gradient(to bottom, #ffffff, #fef2f2);
-        }
-
-        .q-meta {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 12px;
-            font-size: 0.85rem;
-        }
-
-        .lecture-badge {
-            background: #e0e7ff;
-            color: #3730a3;
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-weight: 700;
-        }
-
-        .q-number {
-            background: #f1f5f9;
-            color: #475569;
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-weight: 700;
-            font-family: 'Vazirmatn', sans-serif;
-        }
-
-        .q-text {
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--secondary);
-            margin-bottom: 18px;
-        }
-
-        /* Options */
-        .options-list {
-            display: grid;
-            gap: 12px;
-        }
-
+        .question-card.card-correct { border-color: var(--success); background: linear-gradient(to bottom, #ffffff, #f0fdf4); }
+        .question-card.card-wrong { border-color: var(--danger); background: linear-gradient(to bottom, #ffffff, #fef2f2); }
+        .q-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 0.85rem; flex-wrap: wrap; gap: 8px; }
+        .lecture-badge { background: #e0e7ff; color: #3730a3; padding: 4px 12px; border-radius: 20px; font-weight: 700; }
+        .q-number { background: #f1f5f9; color: #475569; padding: 4px 12px; border-radius: 20px; font-weight: 700; font-family: 'Vazirmatn', sans-serif; }
+        .q-text { font-size: 1.2rem; font-weight: 700; color: var(--secondary); margin-bottom: 18px; }
+        .options-list { display: grid; gap: 12px; }
         .option-item {
             display: flex;
             align-items: center;
@@ -268,12 +136,7 @@
             background: #f8fafc;
             user-select: none;
         }
-
-        .option-item:hover:not(.locked) {
-            background: var(--primary-light);
-            border-color: #93c5fd;
-        }
-
+        .option-item:hover:not(.locked) { background: var(--primary-light); border-color: #93c5fd; }
         .option-letter {
             width: 34px;
             height: 34px;
@@ -285,72 +148,18 @@
             justify-content: center;
             font-weight: 800;
             margin-left: 14px;
-            color: var(--text-main);
             flex-shrink: 0;
-            transition: all 0.2s;
         }
-
-        .option-text {
-            font-size: 1.05rem;
-            font-weight: 600;
-            flex: 1;
-        }
-
-        /* Instant Lock & Color States */
-        .option-item.locked {
-            cursor: not-allowed;
-        }
-
-        .option-item.dimmed {
-            opacity: 0.65;
-        }
-
-        .option-item.correct-answer {
-            background: var(--success-bg) !important;
-            border-color: var(--success) !important;
-            color: #065f46;
-            opacity: 1 !important;
-        }
-
-        .option-item.correct-answer .option-letter {
-            background: var(--success) !important;
-            color: white !important;
-            border-color: var(--success) !important;
-        }
-
-        .option-item.wrong-answer {
-            background: var(--danger-bg) !important;
-            border-color: var(--danger) !important;
-            color: #991b1b;
-            opacity: 1 !important;
-        }
-
-        .option-item.wrong-answer .option-letter {
-            background: var(--danger) !important;
-            color: white !important;
-            border-color: var(--danger) !important;
-        }
-
-        .status-badge {
-            font-family: 'Vazirmatn', sans-serif;
-            font-size: 0.85rem;
-            font-weight: 700;
-            padding: 4px 10px;
-            border-radius: 8px;
-            margin-right: 10px;
-        }
-
-        .badge-correct {
-            background: #d1fae5;
-            color: #065f46;
-        }
-
-        .badge-wrong {
-            background: #fee2e2;
-            color: #991b1b;
-        }
-
-        /* Results Dashboard */
+        .option-text { font-size: 1.05rem; font-weight: 600; flex: 1; }
+        .option-item.locked { cursor: not-allowed; }
+        .option-item.dimmed { opacity: 0.65; }
+        .option-item.correct-answer { background: var(--success-bg) !important; border-color: var(--success) !important; color: #065f46; opacity: 1 !important; }
+        .option-item.correct-answer .option-letter { background: var(--success) !important; color: white !important; border-color: var(--success) !important; }
+        .option-item.wrong-answer { background: var(--danger-bg) !important; border-color: var(--danger) !important; color: #991b1b; opacity: 1 !important; }
+        .option-item.wrong-answer .option-letter { background: var(--danger) !important; color: white !important; border-color: var(--danger) !important; }
+        .status-badge { font-family: 'Vazirmatn', sans-serif; font-size: 0.85rem; font-weight: 700; padding: 4px 10px; border-radius: 8px; margin-right: 10px; }
+        .badge-correct { background: #d1fae5; color: #065f46; }
+        .badge-wrong { background: #fee2e2; color: #991b1b; }
         .results-panel {
             display: none;
             background: white;
@@ -361,77 +170,16 @@
             border: 2px solid var(--primary);
             text-align: center;
             font-family: 'Vazirmatn', sans-serif;
-            animation: fadeIn 0.4s ease;
         }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(-10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .results-panel h2 {
-            font-size: 1.6rem;
-            color: var(--secondary);
-            margin-bottom: 20px;
-        }
-
-        .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 15px;
-            margin-bottom: 25px;
-        }
-
-        .stat-box {
-            padding: 18px;
-            border-radius: 14px;
-            background: #f8fafc;
-            border: 1px solid #e2e8f0;
-        }
-
-        .stat-box.stat-correct {
-            background: var(--success-bg);
-            border-color: #a7f3d0;
-            color: #065f46;
-        }
-
-        .stat-box.stat-wrong {
-            background: var(--danger-bg);
-            border-color: #fecaca;
-            color: #991b1b;
-        }
-
-        .stat-box.stat-score {
-            background: var(--primary-light);
-            border-color: #bfdbfe;
-            color: #1e40af;
-        }
-
-        .stat-num {
-            font-size: 2rem;
-            font-weight: 800;
-            display: block;
-            line-height: 1.2;
-        }
-
-        .stat-label {
-            font-size: 0.95rem;
-            font-weight: 600;
-            margin-top: 4px;
-            display: block;
-        }
-
-        .result-actions {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 12px;
-        }
-
-        .submit-section {
-            margin-top: 30px;
-        }
-
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin: 20px 0 25px; }
+        .stat-box { padding: 18px; border-radius: 14px; background: #f8fafc; border: 1px solid #e2e8f0; }
+        .stat-box.stat-correct { background: var(--success-bg); border-color: #a7f3d0; color: #065f46; }
+        .stat-box.stat-wrong { background: var(--danger-bg); border-color: #fecaca; color: #991b1b; }
+        .stat-box.stat-score { background: var(--primary-light); border-color: #bfdbfe; color: #1e40af; }
+        .stat-num { font-size: 2rem; font-weight: 800; display: block; }
+        .stat-label { font-size: 0.95rem; font-weight: 600; margin-top: 4px; display: block; }
+        .result-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+        .submit-section { margin-top: 30px; }
         .note-banner {
             background: #fffbeb;
             border: 1px solid #fde68a;
@@ -441,47 +189,23 @@
             font-size: 0.9rem;
             margin-bottom: 20px;
             font-family: 'Vazirmatn', sans-serif;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        @media (max-width: 600px) {
-            .header h1 { font-size: 1.4rem; }
-            .q-text { font-size: 1.08rem; }
-            .controls-bar { position: static; }
         }
     </style>
 </head>
 <body>
-
 <div class="container">
-    <!-- Header -->
     <div class="header">
         <h1>تاقیکردنەوەی گشتیی دەروونزانی وەرزشی</h1>
-        <p>٥٩ پرسیاری هەڵبژاردن • وەڵامی ڕاستەوخۆ بە قفڵکردنی هەڵبژاردن و تێکەڵکردنی هەڕەمەکی</p>
+        <p>111 پرسیاری هەڵبژاردنی بێ دووبارە • وەڵامی ڕاستەوخۆ بە قفڵکردن و تێکەڵکردنی هەڕەمەکی</p>
     </div>
 
-    <!-- Results Panel (Hidden initially) -->
     <div id="resultsPanel" class="results-panel">
         <h2>📊 ئەنجامی تاقیکردنەوەکەت</h2>
         <div class="stats-grid">
-            <div class="stat-box stat-score">
-                <span class="stat-num" id="scorePercent">0%</span>
-                <span class="stat-label">ڕێژەی سەرکەوتن</span>
-            </div>
-            <div class="stat-box stat-correct">
-                <span class="stat-num" id="correctCount">0</span>
-                <span class="stat-label">وەڵامی ڕاست</span>
-            </div>
-            <div class="stat-box stat-wrong">
-                <span class="stat-num" id="wrongCount">0</span>
-                <span class="stat-label">وەڵامی هەڵە / وەڵامنەدراو</span>
-            </div>
-            <div class="stat-box">
-                <span class="stat-num" id="totalCount">59</span>
-                <span class="stat-label">کۆی گشتی پرسیارەکان</span>
-            </div>
+            <div class="stat-box stat-score"><span class="stat-num" id="scorePercent">0%</span><span class="stat-label">ڕێژەی سەرکەوتن</span></div>
+            <div class="stat-box stat-correct"><span class="stat-num" id="correctCount">0</span><span class="stat-label">وەڵامی ڕاست</span></div>
+            <div class="stat-box stat-wrong"><span class="stat-num" id="wrongCount">0</span><span class="stat-label">وەڵامی هەڵە / وەڵامنەدراو</span></div>
+            <div class="stat-box"><span class="stat-num" id="totalCount">111</span><span class="stat-label">کۆی گشتی پرسیارەکان</span></div>
         </div>
         <div class="result-actions">
             <button id="toggleWrongBtn" class="btn btn-outline" onclick="toggleWrongOnly()">🔍 تەنها هەڵەکان پیشان بدە</button>
@@ -489,41 +213,34 @@
         </div>
     </div>
 
-    <!-- Sticky Controls Bar -->
     <div class="controls-bar">
         <div class="progress-wrapper">
             <div class="progress-text">
-                <span>وەڵامدراوەکان: <strong id="answeredCount">0</strong> لە <strong id="visibleTotal">59</strong></span>
+                <span>وەڵامدراوەکان: <strong id="answeredCount">0</strong> لە <strong id="visibleTotal">111</strong></span>
                 <span id="progressPercentText">0%</span>
             </div>
-            <div class="progress-bar-bg">
-                <div id="progressBarFill" class="progress-bar-fill"></div>
-            </div>
+            <div class="progress-bar-bg"><div id="progressBarFill" class="progress-bar-fill"></div></div>
         </div>
-
         <div class="filter-group">
             <select id="lectureFilter" onchange="filterByLecture()">
-                <option value="all">هەموو موحازەرەکان (٥٩ پرسیار)</option>
-                <option value="المحاضرة 3-4: الشخصية">المحاضرة 3-4: الشخصية (1-10)</option>
-                <option value="المحاضرة 5-6: الدافعية">المحاضرة 5-6: الدافعية (11-20)</option>
-                <option value="المحاضرة 7-8: القلق">المحاضرة 7-8: القلق (21-31)</option>
-                <option value="المحاضرة 9-10: الإعداد النفسي">المحاضرة 9-10: الإعداد النفسي (33-40)</option>
-                <option value="المحاضرة 11-12: العنف والعدوان">المحاضرة 11-12: العنف والعدوان (41-50)</option>
-                <option value="المحاضرة 13-14: الضغوط والاحتراق">المحاضرة 13-14: الضغوط والاحتراق (51-60)</option>
+                <option value="all">هەموو موحازەرەکان (111 پرسیار)</option>
+                <option value="المحاضرة 3-4: الشخصية">المحاضرة 3-4: الشخصية</option>
+                <option value="المحاضرة 5-6: الدافعية">المحاضرة 5-6: الدافعية</option>
+                <option value="المحاضرة 7-8: القلق">المحاضرة 7-8: القلق</option>
+                <option value="المحاضرة 9-10: الإعداد النفسي">المحاضرة 9-10: الإعداد النفسي</option>
+                <option value="المحاضرة 11-12: العنف والعدوان">المحاضرة 11-12: العنف والعدوان</option>
+                <option value="المحاضرة 13-14: الضغوط والاحتراق">المحاضرة 13-14: الضغوط والاحتراق</option>
             </select>
-            <button class="btn btn-outline" onclick="resetQuiz()" title="تێکەڵکردنەوەی هەڵبژاردنەکان">🔀 تێکەڵکردن</button>
+            <button class="btn btn-outline" onclick="resetQuiz()">🔀 تێکەڵکردن</button>
         </div>
     </div>
 
     <div class="note-banner">
-        <span>🔒</span>
-        <span>بە یەک جار کلیککردن لەسەر هەر هەڵبژاردنێک، ڕاستەوخۆ وەڵامەکە قفڵ دەکرێت و ڕێگا بە گۆڕینی نادرێت: ئەگەر هەڵە بێت بە <strong>سوور</strong> دەردەکەوێت و وەڵامە ڕاستەکە بە <strong>سەوز</strong> پیشان دەدرێت، ئەگەر ڕاستیش بێت بە <strong>سەوز</strong> دەبێت.</span>
+        🔒 بە یەک جار کلیککردن لەسەر هەر هەڵبژاردنێک، ڕاستەوخۆ وەڵامەکە قفڵ دەکرێت و ڕێگا بە گۆڕینی نادرێت: ئەگەر هەڵە بێت بە <strong>سوور</strong> دەردەکەوێت و وەڵامە ڕاستەکە بە <strong>سەوز</strong> پیشان دەدرێت، ئەگەر ڕاستیش بێت بە <strong>سەوز</strong> دەبێت.
     </div>
 
-    <!-- Questions Container -->
     <div id="quizContainer"></div>
 
-    <!-- Submit Button -->
     <div class="submit-section" id="submitSection">
         <button class="btn btn-primary btn-lg" onclick="submitQuiz()">✅ کۆتاییهێنان و بینینی کۆی گشتی ئەنجام و هەڵەکان</button>
     </div>
@@ -531,81 +248,122 @@
 
 <script>
     const rawQuestions = [
-        // المحاضرة 3-4: الشخصية (1 - 10)
-        { id: 1, lecture: "المحاضرة 3-4: الشخصية", q: "عرف البورت الشخصية بأنها", options: ["تنظيم ديناميكي داخل الفرد للأجهزة النفسجسمية", "كمية النشاط", "القوة المركزية الداخلية", "البنية الكلية للسمات"], correct: 0 },
-        { id: 2, lecture: "المحاضرة 3-4: الشخصية", q: "صاحب تعريف كمية النشاط هو", options: ["واتسون 1930", "ألبورت", "مورتن 1934", "أبو حطب"], correct: 0 },
-        { id: 3, lecture: "المحاضرة 3-4: الشخصية", q: "عرف مورتن الشخصية بأنها", options: ["القوة المركزية الداخلية التي توجه سلوك الفرد", "تنظيم ديناميكي", "البنية الكلية", "التنظيم المتكامل"], correct: 0 },
-        { id: 4, lecture: "المحاضرة 3-4: الشخصية", q: "تعريف أبو حطب 1990 هو", options: ["البنية الكلية الفريدة للسمات التي تميز الفرد", "التنظيم المتكامل", "كمية النشاط", "القوة المركزية"], correct: 0 },
-        { id: 5, lecture: "المحاضرة 3-4: الشخصية", q: "ما هي السمة؟", options: ["خاصية ذات ثبات نسبي تختلف من إنسان لآخر", "قوة العضلات فقط", "القلق فقط", "الذكاء فقط"], correct: 0 },
-        { id: 6, lecture: "المحاضرة 3-4: الشخصية", q: "كم اتجاه في تعريف الشخصية؟", options: ["2", "1", "3", "4"], correct: 0 },
-        { id: 7, lecture: "المحاضرة 3-4: الشخصية", q: "قوة العضلات والرشاقة من", options: ["سمات جسمية", "سمات عقلية", "سمات مزاجية", "سمات عصبية"], correct: 0 },
-        { id: 8, lecture: "المحاضرة 3-4: الشخصية", q: "الاكتئاب وضبط النفس من", options: ["سمات مزاجية", "سمات جسمية", "سمات عقلية", "سمات عصبية"], correct: 0 },
-        { id: 9, lecture: "المحاضرة 3-4: الشخصية", q: "القلق وعدم الثقة والخجل من", options: ["سمات عصبية", "سمات مزاجية", "سمات اجتماعية", "سمات عكسية"], correct: 0 },
-        { id: 10, lecture: "المحاضرة 3-4: الشخصية", q: "الهدف الأول لدراسة الشخصية في الرياضة", options: ["تحديد تأثير الرياضة في تطوير وتغيير الشخصية", "الفوز فقط", "زيادة الوزن", "تقليل النوم"], correct: 0 },
-
-        // المحاضرة 5-6: الدافعية (11 - 20)
-        { id: 11, lecture: "المحاضرة 5-6: الدافعية", q: "تعريف الدافعية في المجال الرياضي", options: ["استعداد الرياضي لبذل الجهد لتحقيق هدف معين", "الخوف من الفشل", "قوة العضلات", "القلق"], correct: 0 },
-        { id: 12, lecture: "المحاضرة 5-6: الدافعية", q: "الدافع هو", options: ["حالة من التوتر تثير السلوك وتوجهه", "مثير خارجي", "احتمال تحقيق الهدف", "نتيجة المباراة"], correct: 0 },
-        { id: 13, lecture: "المحاضرة 5-6: الدافعية", q: "الباعث هو", options: ["مثير خارجي يحرك الدافع وينشطه", "حالة توتر", "احتمال تحقيق الهدف", "النجاح"], correct: 0 },
-        { id: 14, lecture: "المحاضرة 5-6: الدافعية", q: "التوقع هو", options: ["مدى احتمال تحقيق الهدف", "حالة توتر", "مثير خارجي", "الفوز"], correct: 0 },
-        { id: 15, lecture: "المحاضرة 5-6: الدافعية", q: "استثارة الدافع تمثل من العملية التدريبية", options: ["70-90%", "10-20%", "30-40%", "100%"], correct: 0 },
-        { id: 16, lecture: "المحاضرة 5-6: الدافعية", q: "من سمات الاستعداد للعمل نحو الإنجاز", options: ["الحافز والعدوانية والتصميم والقيادة", "الشعور بالذنب فقط", "الثقة بالآخرين فقط", "القلق"], correct: 0 },
-        { id: 17, lecture: "المحاضرة 5-6: الدافعية", q: "من سمات الانفعال", options: ["الثقة بالنفس والضبط الانفعالي ويقظة الضمير", "الحافز فقط", "القيادة فقط", "العدوانية فقط"], correct: 0 },
-        { id: 18, lecture: "المحاضرة 5-6: الدافعية", q: "من الدوافع المباشرة", options: ["الإحساس بالرضا نتيجة النشاط", "رفع القدرة على العمل", "اكتساب الصحة", "الاشتراك الإجباري"], correct: 0 },
-        { id: 19, lecture: "المحاضرة 5-6: الدافعية", q: "من الدوافع غير المباشرة", options: ["اكتساب الصحة واللياقة البدنية", "تسجيل الأرقام", "المتعة الجمالية", "الشعور بالارتياح"], correct: 0 },
-        { id: 20, lecture: "المحاضرة 5-6: الدافعية", q: "دافع الإنجاز الرياضي هو", options: ["الرغبة في الفوز بالمنافسة الرياضية", "الخوف", "القلق", "التعب"], correct: 0 },
-
-        // المحاضرة 7-8: القلق (21 - 31)
-        { id: 21, lecture: "المحاضرة 7-8: القلق", q: "قلق المنافسة هو", options: ["القلق الناجم عن مواقف المنافسة", "القلق في الحياة العامة فقط", "الخوف من المدرب", "التعب البدني"], correct: 0 },
-        { id: 22, lecture: "المحاضرة 7-8: القلق", q: "النوعان الشائعان لقلق المنافسة", options: ["القلق الجسمي والقلق المعرفي", "القلق الأخلاقي والموضوعي", "القلق العصابي والاجتماعي", "الخوف والتوتر"], correct: 0 },
-        { id: 23, lecture: "المحاضرة 7-8: القلق", q: "من مظاهر القلق الجسمي", options: ["برودة اليدين وزيادة نبضات القلب والعرق", "الثقة بالنفس", "الهدوء", "التركيز"], correct: 0 },
-        { id: 24, lecture: "المحاضرة 7-8: القلق", q: "الفرق بين الخوف والقلق", options: ["الخوف مصدره معروف والقلق مصدره مجهول", "القلق مصدره معروف", "كلاهما مجهول", "لا فرق"], correct: 0 },
-        { id: 25, lecture: "المحاضرة 7-8: القلق", q: "علاقة الصراع والقلق", options: ["الصراع يولد القلق والقلق يزيد حدة الصراع", "لا علاقة", "القلق يولد الصراع فقط", "الصراع ينهي القلق"], correct: 0 },
-        { id: 26, lecture: "المحاضرة 7-8: القلق", q: "قلق الحالة هو", options: ["توتر مؤقت يزول بزوال السبب", "سمة دائمة", "مرض عقلي", "خوف دائم"], correct: 0 },
-        { id: 27, lecture: "المحاضرة 7-8: القلق", q: "قلق السمة هو", options: ["أكثر ديمومة وسمة من سمات الشخصية", "توتر مؤقت", "خوف عابر", "قلق قبل المباراة فقط"], correct: 0 },
-        { id: 28, lecture: "المحاضرة 7-8: القلق", q: "المستوى الواطئ من القلق يسمى", options: ["القلق الميسر - المفيد", "القلق المعوق", "القلق العصابي", "القلق الأخلاقي"], correct: 0 },
-        { id: 29, lecture: "المحاضرة 7-8: القلق", q: "المستوى العالي من القلق يسمى", options: ["القلق المعوق أو المعرقل", "القلق الميسر", "القلق المفيد", "القلق الواطئ"], correct: 0 },
-        { id: 30, lecture: "المحاضرة 7-8: القلق", q: "حالة حمى البداية هي", options: ["استثارة عصبية عالية", "استثارة عصبية واطئة", "استعداد للكفاح", "هدوء تام"], correct: 0 },
-        { id: 31, lecture: "المحاضرة 7-8: القلق", q: "حالة عدم المبالاة هي", options: ["استثارة عصبية واطئة", "استثارة عصبية عالية", "استعداد للكفاح", "حمى البداية"], correct: 0 },
-
-        // المحاضرة 9-10: الإعداد النفسي (33 - 40)
-        { id: 33, lecture: "المحاضرة 9-10: الإعداد النفسي", q: "الإعداد النفسي طويل المدى يبدأ", options: ["عندما يدرك الرياضي أنه سيشارك في مسابقات عالية", "قبل المباراة بساعة", "بعد المباراة", "أثناء المباراة"], correct: 0 },
-        { id: 34, lecture: "المحاضرة 9-10: الإعداد النفسي", q: "من مبادئ الإعداد طويل المدى", options: ["مراعاة الفروق الفردية وتقوية الثقة بالنفس", "تحميل أعباء خارجية", "إهمال المنافسين", "عدم تحفيز الرياضي"], correct: 0 },
-        { id: 35, lecture: "المحاضرة 9-10: الإعداد النفسي", q: "الإعداد النفسي قصير المدى هو", options: ["إعداد الرياضي قبل اشتراكه بالمباراة ليصل للاستعداد", "إعداد لسنوات", "إعداد بعد الاعتزال", "إعداد طبي فقط"], correct: 0 },
-        { id: 36, lecture: "المحاضرة 9-10: الإعداد النفسي", q: "الإبعاد يستخدم مع من يعاني من", options: ["حمى البداية", "عدم المبالاة", "الاستعداد", "الثقة الزائدة"], correct: 0 },
-        { id: 37, lecture: "المحاضرة 9-10: الإعداد النفسي", q: "الشحن يستخدم مع من يعاني من", options: ["عدم المبالاة", "حمى البداية", "القلق العالي", "الاستعداد"], correct: 0 },
-        { id: 38, lecture: "المحاضرة 9-10: الإعداد النفسي", q: "التعود على مواقف المباراة يهدف إلى", options: ["إكساب القدرة على التكيف لأي موقف", "إبعاده عن المباراة", "زيادة خوفه", "تقليل لياقته"], correct: 0 },
-        { id: 39, lecture: "المحاضرة 9-10: الإعداد النفسي", q: "التدليك يستخدم خاصة لـ", options: ["من يعاني حمى البداية", "من يعاني عدم المبالاة", "من لا يتدرب", "من لا يريد اللعب"], correct: 0 },
-        { id: 40, lecture: "المحاضرة 9-10: الإعداد النفسي", q: "من طرائق الإعداد قصير المدى", options: ["عدم تغيير عادات الفرد اليومية فجأة", "تغيير عاداته فجأة", "إهمال الإحماء", "نقد الرياضي أمام الآخرين"], correct: 0 },
-
-        // المحاضرة 11-12: العنف والعدوان (41 - 50)
-        { id: 41, lecture: "المحاضرة 11-12: العنف والعدوان", q: "العدوان هو", options: ["الهجوم أو فعل معاد موجه نحو شخص أو شيء", "تمني الأذى فقط", "القتل فقط", "الخوف"], correct: 0 },
-        { id: 42, lecture: "المحاضرة 11-12: العنف والعدوان", q: "العنف هو", options: ["يتعدى العدوان حتى يصل للقتل والحرق والتدمير", "تمني الأذى", "الهجوم البسيط", "الغضب الداخلي"], correct: 0 },
-        { id: 43, lecture: "المحاضرة 11-12: العنف والعدوان", q: "العداء هو", options: ["النزوع إلى تمني إيقاع الأذى بالآخرين", "فعل آني ينتهي", "القتل", "الخوف"], correct: 0 },
-        { id: 44, lecture: "المحاضرة 11-12: العنف والعدوان", q: "الغضب هو", options: ["حالات داخلية تتصف بجوانب معرفية وردود فعل فسيولوجية", "فعل معاد", "تمني الأذى", "القتل"], correct: 0 },
-        { id: 45, lecture: "المحاضرة 11-12: العنف والعدوان", q: "العدوان العدائي هدفه", options: ["التمتع والرضا بمشاهدة الأذى", "الحصول على تعزيز خارجي", "تشجيع الجمهور", "إعجاب المدرب"], correct: 0 },
-        { id: 46, lecture: "المحاضرة 11-12: العنف والعدوان", q: "العدوان الوسيلي هدفه", options: ["الحصول على تعزيز خارجي مثل تشجيع الجمهور", "التمتع بالأذى", "إيذاء النفس", "الخوف"], correct: 0 },
-        { id: 47, lecture: "المحاضرة 11-12: العنف والعدوان", q: "أنشطة تشجع العدوان المباشر", options: ["الملاكمة والمصارعة", "الكولف", "التمارين الحرة", "الكرة الطائرة"], correct: 0 },
-        { id: 48, lecture: "المحاضرة 11-12: العنف والعدوان", q: "أنشطة تتميز بالعدوان الموجه نحو الكرة", options: ["الكولف", "الملاكمة", "كرة القدم", "كرة السلة"], correct: 0 },
-        { id: 49, lecture: "المحاضرة 11-12: العنف والعدوان", q: "عوامل مرتبطة بالمنافسة تسبب العدوان", options: ["المكسب والخسارة وتقارب النتائج ومكان المنافسة", "لون الملابس", "اسم الفريق", "وقت النوم"], correct: 0 },
-        { id: 50, lecture: "المحاضرة 11-12: العنف والعدوان", q: "عوامل مرتبطة باللاعب تسبب العدوان", options: ["الاستثارة الانفعالية والخوف من الانتقام", "لون الشعر", "الطول", "الوزن"], correct: 0 },
-
-        // المحاضرة 13-14: الضغوط والاحتراق (51 - 60)
-        { id: 51, lecture: "المحاضرة 13-14: الضغوط والاحتراق", q: "عرف مك جراث الضغوط بأنها", options: ["عدم توازن بين متطلبات الرياضي وقدرته على الاستجابة", "استجابة غير نوعية للجسم", "حالات توتر عالي", "حادثة تولد أزمات"], correct: 0 },
-        { id: 52, lecture: "المحاضرة 13-14: الضغوط والاحتراق", q: "عرف سيلي الضغوط بأنها", options: ["استجابة غير نوعية لجسم الرياضي لطلب أي دافع", "عدم توازن", "توتر عالي", "حادثة تولد أزمات"], correct: 0 },
-        { id: 53, lecture: "المحاضرة 13-14: الضغوط والاحتراق", q: "عرف أسامة كامل راتب الضغوط بأنها", options: ["حالات توتر نفسي عالي بسبب عوامل خارجية", "عدم توازن", "استجابة غير نوعية", "حادثة"], correct: 0 },
-        { id: 54, lecture: "المحاضرة 13-14: الضغوط والاحتراق", q: "من مصادر الضغوط عند الناشئين", options: ["ضغوط التدريب والتنافس والأسرة والجهاز الفني", "ضغوط اللون", "ضغوط الطعام", "ضغوط النوم"], correct: 0 },
-        { id: 55, lecture: "المحاضرة 13-14: الضغوط والاحتراق", q: "مراحل الضغط عند مك جراث 1970", options: ["المطلب البيئي - إدراك المطلب - الاستجابة - النتائج", "النوم والأكل واللعب", "الخوف والقلق والتوتر", "التدريب والمنافسة والراحة"], correct: 0 },
-        { id: 56, lecture: "المحاضرة 13-14: الضغوط والاحتراق", q: "الاحتراق النفسي هو", options: ["حالة تعب وجهد عقلي وجسمي وانفعالي مع يأس وعجز", "فرح وسعادة", "ثقة بالنفس", "نجاح دائم"], correct: 0 },
-        { id: 57, lecture: "المحاضرة 13-14: الضغوط والاحتراق", q: "من مصادر الاحتراق النفسي", options: ["شخصية اللاعب وقيمة الإنجاز وتكرار الإصابة وضغوط التدريب", "لون الملابس", "اسم النادي", "وقت المباراة"], correct: 0 },
-        { id: 58, lecture: "المحاضرة 13-14: الضغوط والاحتراق", q: "من أعراض الاحتراق النفسي", options: ["إنهاك بدني وانفعالي وعقلي ودافعي", "زيادة الثقة", "زيادة الحماس", "تحسن الأداء"], correct: 0 },
-        { id: 59, lecture: "المحاضرة 13-14: الضغوط والاحتراق", q: "الإنهاك الانفعالي هو", options: ["استمرار الإحساس بزيادة التوتر والقلق وضعف التحكم", "تعب بدني", "تباطؤ العمليات العقلية", "نقص الدافعية"], correct: 0 },
-        { id: 60, lecture: "المحاضرة 13-14: الضغوط والاحتراق", q: "الإنهاك الدافعي يرتبط بـ", options: ["نقص واضح بالدافعية نحو الإنجاز وضعف دافع التنافس", "تعب بدني", "توتر عضلي", "زيادة الشهية"], correct: 0 }
+        {"id": 1, "lecture": "المحاضرة 3-4: الشخصية", "q": "عرف البورت الشخصية بأنها", "options": ["تنظيم ديناميكي داخل الفرد للأجهزة النفسجسمية", "كمية النشاط", "القوة المركزية الداخلية", "البنية الكلية للسمات"], "correct": 0},
+        {"id": 2, "lecture": "المحاضرة 3-4: الشخصية", "q": "صاحب تعريف كمية النشاط هو", "options": ["واتسون 1930", "ألبورت", "مورتن 1934", "أبو حطب"], "correct": 0},
+        {"id": 3, "lecture": "المحاضرة 3-4: الشخصية", "q": "عرف مورتن الشخصية بأنها", "options": ["القوة المركزية الداخلية التي توجه سلوك الفرد", "تنظيم ديناميكي", "البنية الكلية", "التنظيم المتكامل"], "correct": 0},
+        {"id": 4, "lecture": "المحاضرة 3-4: الشخصية", "q": "تعريف أبو حطب 1990 هو", "options": ["البنية الكلية الفريدة للسمات التي تميز الفرد", "التنظيم المتكامل", "كمية النشاط", "القوة المركزية"], "correct": 0},
+        {"id": 5, "lecture": "المحاضرة 3-4: الشخصية", "q": "ما هي السمة؟", "options": ["خاصية ذات ثبات نسبي تختلف من إنسان لآخر", "قوة العضلات فقط", "القلق فقط", "الذكاء فقط"], "correct": 0},
+        {"id": 6, "lecture": "المحاضرة 3-4: الشخصية", "q": "كم اتجاه في تعريف الشخصية؟", "options": ["2", "1", "3", "4"], "correct": 0},
+        {"id": 7, "lecture": "المحاضرة 3-4: الشخصية", "q": "قوة العضلات والرشاقة من", "options": ["سمات جسمية", "سمات عقلية", "سمات مزاجية", "سمات عصبية"], "correct": 0},
+        {"id": 8, "lecture": "المحاضرة 3-4: الشخصية", "q": "الاكتئاب وضبط النفس من", "options": ["سمات مزاجية", "سمات جسمية", "سمات عقلية", "سمات عصبية"], "correct": 0},
+        {"id": 9, "lecture": "المحاضرة 3-4: الشخصية", "q": "القلق وعدم الثقة والخجل من", "options": ["سمات عصبية", "سمات مزاجية", "سمات اجتماعية", "سمات عكسية"], "correct": 0},
+        {"id": 10, "lecture": "المحاضرة 3-4: الشخصية", "q": "الهدف الأول لدراسة الشخصية في الرياضة", "options": ["تحديد تأثير الرياضة في تطوير وتغيير الشخصية", "الفوز فقط", "زيادة الوزن", "تقليل النوم"], "correct": 0},
+        {"id": 11, "lecture": "المحاضرة 5-6: الدافعية", "q": "تعريف الدافعية في المجال الرياضي", "options": ["استعداد الرياضي لبذل الجهد لتحقيق هدف معين", "الخوف من الفشل", "قوة العضلات", "القلق"], "correct": 0},
+        {"id": 12, "lecture": "المحاضرة 5-6: الدافعية", "q": "الدافع هو", "options": ["حالة من التوتر تثير السلوك وتوجهه", "مثير خارجي", "احتمال تحقيق الهدف", "نتيجة المباراة"], "correct": 0},
+        {"id": 13, "lecture": "المحاضرة 5-6: الدافعية", "q": "الباعث هو", "options": ["مثير خارجي يحرك الدافع وينشطه", "حالة توتر", "احتمال تحقيق الهدف", "النجاح"], "correct": 0},
+        {"id": 14, "lecture": "المحاضرة 5-6: الدافعية", "q": "التوقع هو", "options": ["مدى احتمال تحقيق الهدف", "حالة توتر", "مثير خارجي", "الفوز"], "correct": 0},
+        {"id": 15, "lecture": "المحاضرة 5-6: الدافعية", "q": "استثارة الدافع تمثل من العملية التدريبية", "options": ["70-90%", "10-20%", "30-40%", "100%"], "correct": 0},
+        {"id": 16, "lecture": "المحاضرة 5-6: الدافعية", "q": "من سمات الاستعداد للعمل نحو الإنجاز", "options": ["الحافز والعدوانية والتصميم والقيادة", "الشعور بالذنب فقط", "الثقة بالآخرين فقط", "القلق"], "correct": 0},
+        {"id": 17, "lecture": "المحاضرة 5-6: الدافعية", "q": "من سمات الانفعال", "options": ["الثقة بالنفس والضبط الانفعالي ويقظة الضمير", "الحافز فقط", "القيادة فقط", "العدوانية فقط"], "correct": 0},
+        {"id": 18, "lecture": "المحاضرة 5-6: الدافعية", "q": "من الدوافع المباشرة", "options": ["الإحساس بالرضا نتيجة النشاط", "رفع القدرة على العمل", "اكتساب الصحة", "الاشتراك الإجباري"], "correct": 0},
+        {"id": 19, "lecture": "المحاضرة 5-6: الدافعية", "q": "من الدوافع غير المباشرة", "options": ["اكتساب الصحة واللياقة البدنية", "تسجيل الأرقام", "المتعة الجمالية", "الشعور بالارتياح"], "correct": 0},
+        {"id": 20, "lecture": "المحاضرة 5-6: الدافعية", "q": "دافع الإنجاز الرياضي هو", "options": ["الرغبة في الفوز بالمنافسة الرياضية", "الخوف", "القلق", "التعب"], "correct": 0},
+        {"id": 21, "lecture": "المحاضرة 7-8: القلق", "q": "قلق المنافسة هو", "options": ["القلق الناجم عن مواقف المنافسة", "القلق في الحياة العامة فقط", "الخوف من المدرب", "التعب البدني"], "correct": 0},
+        {"id": 22, "lecture": "المحاضرة 7-8: القلق", "q": "النوعان الشائعان لقلق المنافسة", "options": ["القلق الجسمي والقلق المعرفي", "القلق الأخلاقي والموضوعي", "القلق العصابي والاجتماعي", "الخوف والتوتر"], "correct": 0},
+        {"id": 23, "lecture": "المحاضرة 7-8: القلق", "q": "من مظاهر القلق الجسمي", "options": ["برودة اليدين وزيادة نبضات القلب والعرق", "الثقة بالنفس", "الهدوء", "التركيز"], "correct": 0},
+        {"id": 24, "lecture": "المحاضرة 7-8: القلق", "q": "الفرق بين الخوف والقلق", "options": ["الخوف مصدره معروف والقلق مصدره مجهول", "القلق مصدره معروف", "كلاهما مجهول", "لا فرق"], "correct": 0},
+        {"id": 25, "lecture": "المحاضرة 7-8: القلق", "q": "علاقة الصراع والقلق", "options": ["الصراع يولد القلق والقلق يزيد حدة الصراع", "لا علاقة", "القلق يولد الصراع فقط", "الصراع ينهي القلق"], "correct": 0},
+        {"id": 26, "lecture": "المحاضرة 7-8: القلق", "q": "قلق الحالة هو", "options": ["توتر مؤقت يزول بزوال السبب", "سمة دائمة", "مرض عقلي", "خوف دائم"], "correct": 0},
+        {"id": 27, "lecture": "المحاضرة 7-8: القلق", "q": "قلق السمة هو", "options": ["أكثر ديمومة وسمة من سمات الشخصية", "توتر مؤقت", "خوف عابر", "قلق قبل المباراة فقط"], "correct": 0},
+        {"id": 28, "lecture": "المحاضرة 7-8: القلق", "q": "المستوى الواطئ من القلق يسمى", "options": ["القلق الميسر - المفيد", "القلق المعوق", "القلق العصابي", "القلق الأخلاقي"], "correct": 0},
+        {"id": 29, "lecture": "المحاضرة 7-8: القلق", "q": "المستوى العالي من القلق يسمى", "options": ["القلق المعوق أو المعرقل", "القلق الميسر", "القلق المفيد", "القلق الواطئ"], "correct": 0},
+        {"id": 30, "lecture": "المحاضرة 7-8: القلق", "q": "حالة حمى البداية هي", "options": ["استثارة عصبية عالية", "استثارة عصبية واطئة", "استعداد للكفاح", "هدوء تام"], "correct": 0},
+        {"id": 31, "lecture": "المحاضرة 7-8: القلق", "q": "حالة عدم المبالاة هي", "options": ["استثارة عصبية واطئة", "استثارة عصبية عالية", "استعداد للكفاح", "حمى البداية"], "correct": 0},
+        {"id": 32, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "الإعداد النفسي طويل المدى يبدأ", "options": ["عندما يدرك الرياضي أنه سيشارك في مسابقات عالية", "قبل المباراة بساعة", "بعد المباراة", "أثناء المباراة"], "correct": 0},
+        {"id": 33, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "من مبادئ الإعداد طويل المدى", "options": ["مراعاة الفروق الفردية وتقوية الثقة بالنفس", "تحميل أعباء خارجية", "إهمال المنافسين", "عدم تحفيز الرياضي"], "correct": 0},
+        {"id": 34, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "الإعداد النفسي قصير المدى هو", "options": ["إعداد الرياضي قبل اشتراكه بالمباراة ليصل للاستعداد", "إعداد لسنوات", "إعداد بعد الاعتزال", "إعداد طبي فقط"], "correct": 0},
+        {"id": 35, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "الإبعاد يستخدم مع من يعاني من", "options": ["حمى البداية", "عدم المبالاة", "الاستعداد", "الثقة الزائدة"], "correct": 0},
+        {"id": 36, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "الشحن يستخدم مع من يعاني من", "options": ["عدم المبالاة", "حمى البداية", "القلق العالي", "الاستعداد"], "correct": 0},
+        {"id": 37, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "التعود على مواقف المباراة يهدف إلى", "options": ["إكساب القدرة على التكيف لأي موقف", "إبعاده عن المباراة", "زيادة خوفه", "تقليل لياقته"], "correct": 0},
+        {"id": 38, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "التدليك يستخدم خاصة لـ", "options": ["من يعاني حمى البداية", "من يعاني عدم المبالاة", "من لا يتدرب", "من لا يريد اللعب"], "correct": 0},
+        {"id": 39, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "من طرائق الإعداد قصير المدى", "options": ["عدم تغيير عادات الفرد اليومية فجأة", "تغيير عاداته فجأة", "إهمال الإحماء", "نقد الرياضي أمام الآخرين"], "correct": 0},
+        {"id": 40, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "العدوان هو", "options": ["الهجوم أو فعل معاد موجه نحو شخص أو شيء", "تمني الأذى فقط", "القتل فقط", "الخوف"], "correct": 0},
+        {"id": 41, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "العنف هو", "options": ["يتعدى العدوان حتى يصل للقتل والحرق والتدمير", "تمني الأذى", "الهجوم البسيط", "الغضب الداخلي"], "correct": 0},
+        {"id": 42, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "العداء هو", "options": ["النزوع إلى تمني إيقاع الأذى بالآخرين", "فعل آني ينتهي", "القتل", "الخوف"], "correct": 0},
+        {"id": 43, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "الغضب هو", "options": ["حالات داخلية تتصف بجوانب معرفية وردود فعل فسيولوجية", "فعل معاد", "تمني الأذى", "القتل"], "correct": 0},
+        {"id": 44, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "العدوان العدائي هدفه", "options": ["التمتع والرضا بمشاهدة الأذى", "الحصول على تعزيز خارجي", "تشجيع الجمهور", "إعجاب المدرب"], "correct": 0},
+        {"id": 45, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "العدوان الوسيلي هدفه", "options": ["الحصول على تعزيز خارجي مثل تشجيع الجمهور", "التمتع بالأذى", "إيذاء النفس", "الخوف"], "correct": 0},
+        {"id": 46, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "أنشطة تشجع العدوان المباشر", "options": ["الملاكمة والمصارعة", "الكولف", "التمارين الحرة", "الكرة الطائرة"], "correct": 0},
+        {"id": 47, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "أنشطة تتميز بالعدوان الموجه نحو الكرة", "options": ["الكولف", "الملاكمة", "كرة القدم", "كرة السلة"], "correct": 0},
+        {"id": 48, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "عوامل مرتبطة بالمنافسة تسبب العدوان", "options": ["المكسب والخسارة وتقارب النتائج ومكان المنافسة", "لون الملابس", "اسم الفريق", "وقت النوم"], "correct": 0},
+        {"id": 49, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "عوامل مرتبطة باللاعب تسبب العدوان", "options": ["الاستثارة الانفعالية والخوف من الانتقام", "لون الشعر", "الطول", "الوزن"], "correct": 0},
+        {"id": 50, "lecture": "المحاضرة 13-14: الضغوط والاحتراق", "q": "عرف مك جراث الضغوط بأنها", "options": ["عدم توازن بين متطلبات الرياضي وقدرته على الاستجابة", "استجابة غير نوعية للجسم", "حالات توتر عالي", "حادثة تولد أزمات"], "correct": 0},
+        {"id": 51, "lecture": "المحاضرة 13-14: الضغوط والاحتراق", "q": "عرف سيلي الضغوط بأنها", "options": ["استجابة غير نوعية لجسم الرياضي لطلب أي دافع", "عدم توازن", "توتر عالي", "حادثة تولد أزمات"], "correct": 0},
+        {"id": 52, "lecture": "المحاضرة 13-14: الضغوط والاحتراق", "q": "عرف أسامة كامل راتب الضغوط بأنها", "options": ["حالات توتر نفسي عالي بسبب عوامل خارجية", "عدم توازن", "استجابة غير نوعية", "حادثة"], "correct": 0},
+        {"id": 53, "lecture": "المحاضرة 13-14: الضغوط والاحتراق", "q": "من مصادر الضغوط عند الناشئين", "options": ["ضغوط التدريب والتنافس والأسرة والجهاز الفني", "ضغوط اللون", "ضغوط الطعام", "ضغوط النوم"], "correct": 0},
+        {"id": 54, "lecture": "المحاضرة 13-14: الضغوط والاحتراق", "q": "مراحل الضغط عند مك جراث 1970", "options": ["المطلب البيئي - إدراك المطلب - الاستجابة - النتائج", "النوم والأكل واللعب", "الخوف والقلق والتوتر", "التدريب والمنافسة والراحة"], "correct": 0},
+        {"id": 55, "lecture": "المحاضرة 13-14: الضغوط والاحتراق", "q": "الاحتراق النفسي هو", "options": ["حالة تعب وجهد عقلي وجسمي وانفعالي مع يأس وعجز", "فرح وسعادة", "ثقة بالنفس", "نجاح دائم"], "correct": 0},
+        {"id": 56, "lecture": "المحاضرة 13-14: الضغوط والاحتراق", "q": "من مصادر الاحتراق النفسي", "options": ["شخصية اللاعب وقيمة الإنجاز وتكرار الإصابة وضغوط التدريب", "لون الملابس", "اسم النادي", "وقت المباراة"], "correct": 0},
+        {"id": 57, "lecture": "المحاضرة 13-14: الضغوط والاحتراق", "q": "من أعراض الاحتراق النفسي", "options": ["إنهاك بدني وانفعالي وعقلي ودافعي", "زيادة الثقة", "زيادة الحماس", "تحسن الأداء"], "correct": 0},
+        {"id": 58, "lecture": "المحاضرة 13-14: الضغوط والاحتراق", "q": "الإنهاك الانفعالي هو", "options": ["استمرار الإحساس بزيادة التوتر والقلق وضعف التحكم", "تعب بدني", "تباطؤ العمليات العقلية", "نقص الدافعية"], "correct": 0},
+        {"id": 59, "lecture": "المحاضرة 13-14: الضغوط والاحتراق", "q": "الإنهاك الدافعي يرتبط بـ", "options": ["نقص واضح بالدافعية نحو الإنجاز وضعف دافع التنافس", "تعب بدني", "توتر عضلي", "زيادة الشهية"], "correct": 0},
+        {"id": 60, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "طريقة الابعاد في الاعداد قصير المدى تعني:", "options": ["استخدام مختلف الطرائق التي تبعد الرياضي عن التفكير الدائم في المنافسة وتستخدم للرياضي الذي يعاني من حمى البداية", "العيش في جو المباراة", "التعود على مواقف المباراة", "استخدام التدليك"], "correct": 0},
+        {"id": 61, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "طريقة الشحن في الاعداد قصير المدى تعني:", "options": ["العيش في جو المباراة والاندماج الكلي في كل ما يحيط بالمباراة وتستخدم مع الرياضي الذي تظهر لديه اعراض عدم المبالاة", "ابعاد الرياضي عن التفكير", "عدم تغيير العادات", "التعود على المباراة"], "correct": 0},
+        {"id": 62, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "طريقة التعود على مواقف المباراة تهدف الى:", "options": ["اكساب الرياضي القدرة على التكيف لاي موقف قد يتعرض له اثناء المباراة", "ابعاده عن المباراة", "زيادة الخوف", "عدم الاهتمام بالاحماء"], "correct": 0},
+        {"id": 63, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "استخدام التدليك في الاعداد قصير المدى يستخدم خاصة للرياضي الذي يظهر اعراض:", "options": ["حمى البداية", "عدم المبالاة", "الاستعداد", "الثقة العالية"], "correct": 0},
+        {"id": 64, "lecture": "المحاضرة 9-10: الإعداد النفسي", "q": "من طرائق الاعداد النفسي قصير المدى:", "options": ["عدم التغير المفاجئ لعادات الفرد اليومية", "تغيير العادات فجأة", "عدم الاهتمام بالاحماء", "اهمال التوجيه"], "correct": 0},
+        {"id": 65, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "الغضب يعني:", "options": ["حالات داخلية تتصف بجوانب معرفية خاصة واحساسات وردود افعال فسيولوجية وسلوك تعبيري معين تنزع للظهور فجأة ويصعب التحكم بها", "فعل معاد موجه", "تمني الاذى", "القتل والتدمير"], "correct": 0},
+        {"id": 66, "lecture": "المحاضرة 7-8: القلق", "q": "ماذا يجب على المدرب عندما يلاحظ مظاهر الخوف الشديد لدى لاعب؟", "options": ["ان يسعى الى معرفة اسباب هذا الخوف وقد يتطلب عمل جلسات خاصة", "تجاهله", "نقده امام الاخرين", "طرده من الفريق"], "correct": 0},
+        {"id": 67, "lecture": "المحاضرة 7-8: القلق", "q": "من وسائل تعويد الرياضي على مواقف المنافسة:", "options": ["ممارسة التدريب في الاماكن التي سوف تجري فيها المنافسة", "عدم معرفة المنافس", "عدم استخدام ادوات المنافسة", "نقد الرياضي امام الاخرين"], "correct": 0},
+        {"id": 68, "lecture": "المحاضرة 7-8: القلق", "q": "يجب على المدرب ان يتجنب:", "options": ["نقد الرياضيين امام الاخرين لانه يؤدي الى ارتفاع مستوى القلق", "التدعيم اللفظي", "بناء الثقة", "ملاحظة القلق"], "correct": 0},
+        {"id": 69, "lecture": "المحاضرة 7-8: القلق", "q": "انتقال القلق والخوف من المدرب الى الرياضي:", "options": ["يزيد الامر صعوبة", "يقلل القلق", "لا يؤثر", "يبني الثقة"], "correct": 0},
+        {"id": 70, "lecture": "المحاضرة 7-8: القلق", "q": "قلق الحالة يعرف بانه:", "options": ["حالة انفعالية ذاتية يشعر فيها الفرد بالخوف والتوتر ويمكن ان تتميز في شدتها من وقت لاخر", "سمة دائمة", "مرض دائم", "عادة ثابتة"], "correct": 0},
+        {"id": 71, "lecture": "المحاضرة 7-8: القلق", "q": "الفرق بين القلق والصراع هو:", "options": ["الصراع هو اساس غريزي في اعماق النفس اللاشعورية يؤدي الى القلق فالثاني يولد الاول والاول يزيد حدة الثاني", "لا فرق", "القلق يولد الصراع فقط", "الصراع اخف من القلق"], "correct": 0},
+        {"id": 72, "lecture": "المحاضرة 7-8: القلق", "q": "الفرق بين القلق والخوف هو:", "options": ["الخوف مصدره معروف وواضح بينما مصدر القلق مجهول ولا يعرف الفرد مصدره", "القلق مصدره معروف", "لا فرق بينهما", "الخوف اطول بقاء"], "correct": 0},
+        {"id": 73, "lecture": "المحاضرة 7-8: القلق", "q": "حالة الخوف تكون:", "options": ["عابرة ومؤقتة والقلق اكثر طولا في بقائه", "دائمة", "اشد من القلق دائما", "لا ترتبط بالخطر"], "correct": 0},
+        {"id": 74, "lecture": "المحاضرة 7-8: القلق", "q": "التوتر يحدث عندما:", "options": ["يوجد عدم توازن واضح بين ما يدركه الرياضي لما مطلوب منه وبين ما يدركه بالنسبة لاستعداده وقدراته", "يوجد توازن بين المطلوب والقدرة", "لا توجد بيئة", "لا يوجد ادراك"], "correct": 0},
+        {"id": 75, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "العداء يعني:", "options": ["النزوع الى تمني ايقاع الاذى بالاخرين", "فعل معاد مباشر", "القتل فقط", "الغضب اللحظي"], "correct": 0},
+        {"id": 76, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "التعريف الاجرائي للعدوان الرياضي هو:", "options": ["الفعل او الفكرة الصادران من الرياضي بمفرده او مع زملائه والضاران بالنفس او الغير او بكليهما يحدث بفعل مثير ما", "فعل بدون مثير", "شعور داخلي فقط", "تمني الخير"], "correct": 0},
+        {"id": 77, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "العدوان في المجال الرياضي هو السلوك الذي يقوم به لاعب او اكثر لمحاولة:", "options": ["اصابة او احداث ضرر او ايذاء اللاعبين من الفريق المنافس", "مساعدة المنافس", "احترام المنافس", "تشجيع المنافس"], "correct": 0},
+        {"id": 78, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "العدوان العدائي هو السلوك الذي يحاول فيه الفرد اصابة كائن حي اخر بهدف:", "options": ["التمتع والرضا بمشاهدة هذا الاذى نتيجة للسلوك العدواني", "الحصول على تعزيز خارجي", "تشجيع الجمهور", "اعجاب المدرب"], "correct": 0},
+        {"id": 79, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "العدوان الوسيلي هو السلوك الذي يحاول اصابة كائن حي اخر بهدف:", "options": ["الحصول على تعزيز او تدعيم خارجي مثل تشجيع الجمهور او اعجاب المدرب وليس بهدف التمتع بالالم", "التمتع بالاذى", "الرضا الذاتي فقط", "لا هدف له"], "correct": 0},
+        {"id": 80, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "في العدوان الوسيلي يكون السلوك العدواني:", "options": ["وسيلة لغاية معينة مثل الحصول على ثواب معين", "غاية بحد ذاته", "بدون غاية", "عشوائي"], "correct": 0},
+        {"id": 81, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "كم عدد فئات العوامل المسببة للعدوان في الرياضة؟", "options": ["ثلاث فئات", "فئتان", "اربع فئات", "خمس فئات"], "correct": 0},
+        {"id": 82, "lecture": "المحاضرة 5-6: الدافعية", "q": "دوافع الانتماء تعني:", "options": ["الاقتراب والاستمتاع بالتعاون مع الفريق والحصول على اعجاب وحب والتمسك بصديق والاحتفاظ بالولاء له", "الرغبة في الفوز فقط", "الخوف من الفشل", "الاستطلاع"], "correct": 0},
+        {"id": 83, "lecture": "المحاضرة 5-6: الدافعية", "q": "دافع الاستطلاع يثار عندما:", "options": ["يكون المثير جديدا", "يكون المثير قديما", "يكون المثير مملا", "لا يوجد مثير"], "correct": 0},
+        {"id": 84, "lecture": "المحاضرة 5-6: الدافعية", "q": "اذا كانت الجدة تامة او عرض المثير بصورة مفاجئة فقد يستثير:", "options": ["الخوف او الاحجام", "الفرح", "النجاح", "الثقة"], "correct": 0},
+        {"id": 85, "lecture": "المحاضرة 5-6: الدافعية", "q": "دافع الانجاز الرياضي يعرف بانه:", "options": ["الرغبة في الفوز بالمنافسة الرياضية", "الرغبة في الهروب", "الرغبة في الراحة", "الخوف من المنافسة"], "correct": 0},
+        {"id": 86, "lecture": "المحاضرة 5-6: الدافعية", "q": "من عرف الدافعية للانجاز بانها استعداد ثابت نسبيا في الشخصية يحدد مدى سعي الانسان ومثابرته لتحقيق نجاح؟", "options": ["اتكنسون", "عمرو بدران", "وودورث", "تتكو"], "correct": 0},
+        {"id": 87, "lecture": "المحاضرة 5-6: الدافعية", "q": "الحديث مع النفس Talk Self يؤثر على الانجاز في:", "options": ["اثناء التمرين الانجاز التدريبي واثناء المباراة الانجاز التنافسي", "اثناء التمرين فقط", "اثناء المباراة فقط", "لا يؤثر"], "correct": 0},
+        {"id": 88, "lecture": "المحاضرة 5-6: الدافعية", "q": "ما هي الفئات الست الرئيسة لدوافع ممارسة النشاط الرياضي عند تحليلها؟", "options": ["تنمية المهارة الانتساب لجماعة الحصول على النجاح والتقدير التمرين وتحسين اللياقة التخلص من الطاقة الحصول على خبرة التحدي والاستثارة", "الفوز فقط", "المال فقط", "الشهرة فقط"], "correct": 0},
+        {"id": 89, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "فئات اسباب العدوان هي:", "options": ["العوامل المرتبطة بخصائص الانشطة الرياضية والعوامل المرتبطة بخصائص المنافسة والعوامل المرتبطة بخصائص اللاعب", "الجمهور فقط", "المدرب فقط", "الحكم فقط"], "correct": 0},
+        {"id": 90, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "من الانشطة التي تشجع العدوان المباشر تحت الصيغ القانونية:", "options": ["الملاكمة والمصارعة", "كرة القدم", "الكرة الطائرة", "الكولف"], "correct": 0},
+        {"id": 91, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "من الانشطة التي تشجع العدوان المباشر بدرجة محدودة الاحتكاك:", "options": ["كرة القدم وكرة السلة", "الملاكمة", "التمارين الحرة", "الكولف"], "correct": 0},
+        {"id": 92, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "من الانشطة التي تتميز بالعدوان غير المباشر نحو المنافس:", "options": ["ضرب الكرة لساحة الخصم بالكرة الطائرة", "الملاكمة", "كرة القدم", "التمارين الحرة"], "correct": 0},
+        {"id": 93, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "من الانشطة التي تتميز بالعدوان الموجه نحو الكرة:", "options": ["الكولف", "الملاكمة", "كرة السلة", "المصارعة"], "correct": 0},
+        {"id": 94, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "من الانشطة التي لا تتضمن العدوان المباشر او غير المباشر:", "options": ["التمارين الحرة", "الملاكمة", "كرة القدم", "الكرة الطائرة"], "correct": 0},
+        {"id": 95, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "من العوامل المرتبطة بخصائص المنافسة الرياضية:", "options": ["المكسب والخسارة تقارب النتائج تباين النتائج ترتيب الفريق مكان المنافسة مدة اللعب", "لون الملعب", "اسم الفريق", "نوع الكرة فقط"], "correct": 0},
+        {"id": 96, "lecture": "المحاضرة 11-12: العنف والعدوان", "q": "من العوامل المرتبطة بخصائص اللاعب الرياضي المسببة للعدوان:", "options": ["الاستثارة الانفعالية الاتجاه النفسي نحو المنافسة الخوف من الانتقام الثأر الحالة البدنية والمهارية الفروق بين الجنسين", "مكان المنافسة فقط", "مدة اللعب فقط", "ترتيب الفريق فقط"], "correct": 0},
+        {"id": 97, "lecture": "المحاضرة 7-8: القلق", "q": "التوتر يتضمن ثلاثة عناصر هي:", "options": ["البيئة والادراكات واستجابات الرياضي في شكل استثارة", "الخوف القلق الصراع", "الجسم العقل الروح", "الفوز الخسارة التعادل"], "correct": 0},
+        {"id": 98, "lecture": "المحاضرة 7-8: القلق", "q": "القلق يختلف عن الاستثارة في انه:", "options": ["يشمل درجة من التنشيط فضلا عن شموله حالة انفعالية غير سارة واتجاه الانفعال فيه سلبي", "لا يشمل تنشيطا", "اتجاهه ايجابي دائما", "لا يرتبط بالسلوك"], "correct": 0},
+        {"id": 99, "lecture": "المحاضرة 7-8: القلق", "q": "القلق الموضوعي ينتج من:", "options": ["ادراك الخطر في العالم الخارجي", "خطر مجهول", "الشعور بالاثم", "ضمير الانسان"], "correct": 0},
+        {"id": 100, "lecture": "المحاضرة 7-8: القلق", "q": "القلق العصابي ينتج من:", "options": ["رد فعل لخطر مجهول مصدره غامض واسبابه غير واضحة", "خطر خارجي واضح", "الشعور بالذنب", "موقف وقتي"], "correct": 0},
+        {"id": 101, "lecture": "المحاضرة 7-8: القلق", "q": "القلق الاخلاقي يسببه:", "options": ["ضمير الانسان نتيجة الشعور بالاثم او الخجل من فعل يتقاطع مع الضمير", "خطر خارجي", "خطر مجهول", "المنافسة فقط"], "correct": 0},
+        {"id": 102, "lecture": "المحاضرة 7-8: القلق", "q": "علاقة الانجاز الرياضي بمستوى القلق هي علاقة:", "options": ["عكسية فاصحاب القلق العالي يكون انجازهم منخفضا", "طردية", "لا توجد علاقة", "ثابتة"], "correct": 0},
+        {"id": 103, "lecture": "المحاضرة 3-4: الشخصية", "q": "من امثلة السمات الاجتماعية والخلقية:", "options": ["الاخلاص والامانة والصدق", "قوة العضلات", "شدة الانفعال", "القلق"], "correct": 0},
+        {"id": 104, "lecture": "المحاضرة 3-4: الشخصية", "q": "السمات الجسمية تشمل:", "options": ["شكل ومقاييس الجسم والاعضاء وقوة العضلات والرشاقة والصحة", "التحليل الابداعي", "الاكتئاب", "التعاون"], "correct": 0},
+        {"id": 105, "lecture": "المحاضرة 3-4: الشخصية", "q": "السمات العقلية تشمل:", "options": ["التحليل الابداعي والقدرات الخاصة ومهارات الذكاء والقدرة على التعلم والتصور العقلي", "شكل الجسم", "الخجل", "الصدق"], "correct": 0},
+        {"id": 106, "lecture": "المحاضرة 3-4: الشخصية", "q": "السمات العصبية تشمل:", "options": ["القلق وعدم الثقة والخجل والخوف المكبوت", "الرشاقة", "الذكاء", "التعاون"], "correct": 0},
+        {"id": 107, "lecture": "المحاضرة 3-4: الشخصية", "q": "السمات العكسية تعني:", "options": ["ان يظهر الانسان عكس ما يبديه مثل القسوة يظهر الرحمة", "ان يظهر الانسان ما يبديه فعلا", "ان يكون صادقا دائما", "ان يكون شجاعا"], "correct": 0},
+        {"id": 108, "lecture": "المحاضرة 3-4: الشخصية", "q": "ما هو الهدف العام من دراسة الشخصية؟", "options": ["التوصل الى تعميمات دقيقة تعطي الفرصة والامكانيات لتفسير سلوك الانسان والتنبؤ به", "حفظ المعلومات فقط", "تغيير شكل الجسم", "زيادة القوة البدنية"], "correct": 0},
+        {"id": 109, "lecture": "المحاضرة 3-4: الشخصية", "q": "ما هما هدفا دراسة الشخصية في الرياضة؟", "options": ["تحديد تأثير الرياضة في تطور او تغيير الشخصية وتحديد تأثير الشخصية في الاداء الرياضي", "زيادة الوزن ونقصانه", "الفوز والخسارة فقط", "التدريب البدني فقط"], "correct": 0},
+        {"id": 110, "lecture": "المحاضرة 3-4: الشخصية", "q": "القيمة الاجتماعية لدراسة الشخصية في الرياضة تبين:", "options": ["اهمية الرياضة في تطوير السلوك الانساني وان ممارسة الرياضة تؤدي الى خفض السلوك العدواني", "زيادة العدوان", "ضعف اللياقة", "عدم اهمية الرياضة"], "correct": 0},
+        {"id": 111, "lecture": "المحاضرة 3-4: الشخصية", "q": "ممارسة الرياضة تساعد على التخلص من بعض الاعراض النفسية مثل:", "options": ["الاكتئاب ولتنفيس الطاقة", "السعادة فقط", "الذكاء", "القوة"], "correct": 0}
     ];
 
     const arabicLetters = ["أ", "ب", "ج", "د"];
     let shuffledQuestions = [];
-    let userAnswers = {}; // { questionId: selectedOptionIndexInShuffledArray }
+    let userAnswers = {};
     let isSummaryShown = false;
     let showWrongOnly = false;
 
@@ -619,19 +377,12 @@
     }
 
     function initQuiz() {
-        shuffledQuestions = rawQuestions.map(item => {
-            const optionsWithFlag = item.options.map((text, idx) => ({
-                text: text,
-                isCorrect: idx === item.correct
-            }));
-            const randomizedOptions = shuffleArray(optionsWithFlag);
-            return {
-                id: item.id,
-                lecture: item.lecture,
-                q: item.q,
-                options: randomizedOptions
-            };
-        });
+        shuffledQuestions = rawQuestions.map(item => ({
+            id: item.id,
+            lecture: item.lecture,
+            q: item.q,
+            options: shuffleArray(item.options.map((text, idx) => ({ text, isCorrect: idx === item.correct })))
+        }));
         userAnswers = {};
         isSummaryShown = false;
         showWrongOnly = false;
@@ -646,105 +397,60 @@
         const container = document.getElementById('quizContainer');
         const filterVal = document.getElementById('lectureFilter').value;
         container.innerHTML = '';
-
         let visibleCount = 0;
 
         shuffledQuestions.forEach((item) => {
             if (filterVal !== 'all' && item.lecture !== filterVal) return;
-
             const selectedIdx = userAnswers[item.id];
             const isAnswered = selectedIdx !== undefined;
             const isCorrect = isAnswered && item.options[selectedIdx].isCorrect;
-
             if (showWrongOnly && isCorrect) return;
-
             visibleCount++;
 
             const card = document.createElement('div');
-            card.className = 'question-card';
-            if (isAnswered) {
-                card.classList.add(isCorrect ? 'card-correct' : 'card-wrong');
-            }
+            card.className = 'question-card' + (isAnswered ? (isCorrect ? ' card-correct' : ' card-wrong') : '');
 
             let statusHtml = '';
-            if (isAnswered) {
-                if (isCorrect) {
-                    statusHtml = `<span class="status-badge badge-correct">✓ ڕاستە</span>`;
-                } else {
-                    statusHtml = `<span class="status-badge badge-wrong">✕ هەڵەیە</span>`;
-                }
-            } else if (isSummaryShown) {
-                statusHtml = `<span class="status-badge badge-wrong">! وەڵام نەدراوەتەوە</span>`;
-            }
+            if (isAnswered) statusHtml = isCorrect ? `<span class="status-badge badge-correct">✓ ڕاستە</span>` : `<span class="status-badge badge-wrong">✕ هەڵەیە</span>`;
+            else if (isSummaryShown) statusHtml = `<span class="status-badge badge-wrong">! وەڵام نەدراوەتەوە</span>`;
 
-            let optionsHtml = '';
-            item.options.forEach((opt, optIdx) => {
+            const optionsHtml = item.options.map((opt, optIdx) => {
                 let optClass = 'option-item';
                 if (isAnswered) {
                     optClass += ' locked';
-                    if (opt.isCorrect) {
-                        optClass += ' correct-answer';
-                    } else if (selectedIdx === optIdx) {
-                        optClass += ' wrong-answer';
-                    } else {
-                        optClass += ' dimmed';
-                    }
+                    if (opt.isCorrect) optClass += ' correct-answer';
+                    else if (selectedIdx === optIdx) optClass += ' wrong-answer';
+                    else optClass += ' dimmed';
                 }
-
                 const clickAttr = isAnswered ? '' : `onclick="selectOption(${item.id}, ${optIdx})"`;
-
-                optionsHtml += `
-                    <div class="${optClass}" ${clickAttr}>
-                        <div class="option-letter">${arabicLetters[optIdx]}</div>
-                        <div class="option-text">${opt.text}</div>
-                    </div>
-                `;
-            });
+                return `<div class="${optClass}" ${clickAttr}><div class="option-letter">${arabicLetters[optIdx]}</div><div class="option-text">${opt.text}</div></div>`;
+            }).join('');
 
             card.innerHTML = `
-                <div class="q-meta">
-                    <span class="lecture-badge">${item.lecture}</span>
-                    <div>
-                        ${statusHtml}
-                        <span class="q-number">پرسیاری ${item.id}</span>
-                    </div>
-                </div>
+                <div class="q-meta"><span class="lecture-badge">${item.lecture}</span><div>${statusHtml}<span class="q-number">پرسیاری ${item.id}</span></div></div>
                 <div class="q-text">${item.id}- ${item.q}</div>
-                <div class="options-list">
-                    ${optionsHtml}
-                </div>
+                <div class="options-list">${optionsHtml}</div>
             `;
-
             container.appendChild(card);
         });
 
         if (visibleCount === 0 && showWrongOnly) {
-            container.innerHTML = `
-                <div class="question-card" style="text-align:center; padding: 40px; font-family: 'Vazirmatn', sans-serif;">
-                    <h3 style="color: var(--success); font-size: 1.4rem;">🎉 پیرۆزە! هیچ وەڵامێکی هەڵەت نییە لەم بەشەدا!</h3>
-                </div>
-            `;
+            container.innerHTML = `<div class="question-card" style="text-align:center;padding:40px;"><h3 style="color:var(--success);font-size:1.4rem;">🎉 پیرۆزە! هیچ وەڵامێکی هەڵەت نییە لەم بەشەدا!</h3></div>`;
         }
-
         document.getElementById('visibleTotal').textContent = getFilteredQuestions().length;
     }
 
     function getFilteredQuestions() {
         const filterVal = document.getElementById('lectureFilter').value;
-        return filterVal === 'all' 
-            ? shuffledQuestions 
-            : shuffledQuestions.filter(q => q.lecture === filterVal);
+        return filterVal === 'all' ? shuffledQuestions : shuffledQuestions.filter(q => q.lecture === filterVal);
     }
 
     function selectOption(questionId, optionIndex) {
-        // Strictly prevent changing answer once selected
         if (userAnswers[questionId] !== undefined) return;
         userAnswers[questionId] = optionIndex;
         renderQuiz();
         updateProgress();
-        if (isSummaryShown) {
-            calculateResults();
-        }
+        if (isSummaryShown) calculateResults();
     }
 
     function updateProgress() {
@@ -752,7 +458,6 @@
         const answeredInFilter = filtered.filter(q => userAnswers[q.id] !== undefined).length;
         const totalInFilter = filtered.length;
         const percent = totalInFilter === 0 ? 0 : Math.round((answeredInFilter / totalInFilter) * 100);
-
         document.getElementById('answeredCount').textContent = answeredInFilter;
         document.getElementById('visibleTotal').textContent = totalInFilter;
         document.getElementById('progressPercentText').textContent = percent + '%';
@@ -762,29 +467,19 @@
     function filterByLecture() {
         renderQuiz();
         updateProgress();
-        if (isSummaryShown) {
-            calculateResults();
-        }
+        if (isSummaryShown) calculateResults();
     }
 
     function calculateResults() {
         const filtered = getFilteredQuestions();
-        let correct = 0;
-        let wrong = 0;
-
+        let correct = 0, wrong = 0;
         filtered.forEach(q => {
             const sel = userAnswers[q.id];
-            if (sel !== undefined && q.options[sel].isCorrect) {
-                correct++;
-            } else {
-                wrong++;
-            }
+            if (sel !== undefined && q.options[sel].isCorrect) correct++;
+            else wrong++;
         });
-
         const total = filtered.length;
-        const percent = total === 0 ? 0 : Math.round((correct / total) * 100);
-
-        document.getElementById('scorePercent').textContent = percent + '%';
+        document.getElementById('scorePercent').textContent = (total === 0 ? 0 : Math.round((correct / total) * 100)) + '%';
         document.getElementById('correctCount').textContent = correct;
         document.getElementById('wrongCount').textContent = wrong;
         document.getElementById('totalCount').textContent = total;
@@ -801,8 +496,7 @@
 
     function toggleWrongOnly() {
         showWrongOnly = !showWrongOnly;
-        const btn = document.getElementById('toggleWrongBtn');
-        btn.textContent = showWrongOnly ? '📋 پیشاندانی هەموو پرسیارەکان' : '🔍 تەنها هەڵەکان پیشان بدە';
+        document.getElementById('toggleWrongBtn').textContent = showWrongOnly ? '📋 پیشاندانی هەموو پرسیارەکان' : '🔍 تەنها هەڵەکان پیشان بدە';
         renderQuiz();
     }
 
@@ -813,6 +507,5 @@
 
     initQuiz();
 </script>
-
 </body>
 </html>
